@@ -14,17 +14,12 @@ h2 { font: 700 .95rem Montserrat, sans-serif; }
 hr { width: 118px; margin: 14px auto; border: 0; border-top: 2px solid #999; }
 .nota { max-width: 160px; margin: 0 auto 12px; font-size: .5rem; font-style: italic; color: #777; }
 
-nav { position: fixed; top: 0; bottom: 0; right: 9%; display: flex; align-items: center; outline: none; }
-.dots { display: flex; flex-direction: column; align-items: flex-end; min-width: 30px; }
-.dots span, .boton { width: 5px; height: 5px; margin: 3.5px 0; border-radius: 6px; background: #000; transition: width .35s, height .35s, border-radius .35s, color .2s; }
-.item { position: relative; }
-.boton { display: grid; place-items: center; overflow: hidden; white-space: nowrap; color: transparent; text-decoration: none; font: 700 1.1rem Montserrat, sans-serif; pointer-events: none; }
-nav:hover span, nav:focus-within span { width: var(--w, 5px); }
-nav:hover .boton, nav:focus-within .boton { width: 200px; height: 58px; border-radius: 16px; color: #fff; pointer-events: auto; }
-.sub { position: absolute; right: 100%; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 4px; padding-right: 8px; visibility: hidden; opacity: 0; transition: .3s; }
-.item:hover .sub, .item:focus-within .sub { visibility: visible; opacity: 1; }
-.sub a { width: 130px; padding: 8px; border-radius: 10px; background: #000; color: #fff; text-align: center; text-decoration: none; font: 700 .85rem Montserrat, sans-serif; }
-nav .boton:hover, .sub a:hover, nav .boton:focus-visible, .sub a:focus-visible { background: #444; }
+.home nav { position: fixed; top: 0; bottom: 0; right: 9%; display: flex; align-items: center; pointer-events: none; }
+.dots { display: flex; flex-direction: column; align-items: flex-end; }
+.dots > * { flex: none; width: 5px; height: 5px; margin: 3.5px 0; border-radius: 18px; background: #000; }
+.boton { display: grid; place-items: center; overflow: hidden; white-space: nowrap; color: #fff; font: 700 0px Montserrat, sans-serif; text-decoration: none; }
+.abierto .boton { pointer-events: auto; }
+.boton:hover, .boton:focus-visible { background: #333; }
 
 .interior { max-width: 1000px; margin: auto; padding: 32px 24px; }
 .interior > a { color: #000; }
@@ -32,11 +27,14 @@ nav .boton:hover, .sub a:hover, nav .boton:focus-visible, .sub a:focus-visible {
 .galeria section { padding: 32px 0; border-top: 2px solid #000; }
 .galeria img { width: 100%; max-width: 440px; margin: 16px 16px 0 0; }
 
+.meses { text-align: center; }
+.volver { display: block; text-align: left; }
+.lista { display: flex; flex-direction: column; align-items: center; gap: 14px; margin-bottom: 40px; }
+.lista a { width: 160px; padding: 10px; border-radius: 18px; background: #000; color: #fff; text-decoration: none; font: 700 1.1rem Montserrat, sans-serif; transition: width .25s; }
+.lista a:hover, .lista a:focus-visible { width: 210px; }
+.meses .galeria section { display: none; }
+.meses .galeria section:target { display: block; }
 @media (max-width: 760px) {
   .home main { margin-left: 4%; width: 78%; }
-  nav { right: 3%; }
-  nav:hover .boton, nav:focus-within .boton { width: 150px; height: 48px; font-size: .9rem; }
-  .sub { position: static; transform: none; display: none; padding: 4px 0 0; }
-  .sub a { width: 100%; }
-  .item:hover .sub, .item:focus-within .sub { display: flex; visibility: visible; opacity: 1; }
+  .home nav { right: 3%; }
 }
