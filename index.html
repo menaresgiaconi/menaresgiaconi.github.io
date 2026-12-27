@@ -24,7 +24,8 @@ h2.title img{width:62%;margin:auto}
 .socials img{height:1.8em}
 .gallery{display:grid;grid-template-columns:1fr 1fr;align-items:end}
 nav{align-self:start;display:grid;gap:4.5em}
-nav a{color:inherit;text-decoration:none}
+nav a{color:inherit;text-decoration:none;justify-self:start;border:2px solid #222;border-radius:6px 14px 5px 12px/13px 5px 15px 6px;padding:.35em 1em}
+nav a:hover{background:#222;color:#fff}
 a:hover{text-decoration:underline}
 a:focus-visible{outline:2px dashed #141414;outline-offset:4px}
 footer{display:grid;grid-template-columns:1fr 1fr;gap:2em;padding:1em 3vw 3em;text-align:center;color:#666;font:clamp(12px,.8vw,15px)/1.5 "Poiret One",sans-serif}
@@ -51,9 +52,8 @@ nav{gap:2em}
       <p class="bar bio">I’m an independent self-taught artist born in Chile.<br>I mainly illustrate and animate for my personal interests.</p>
       <h2 class="bar">Socials</h2>
       <div class="bar socials">
-        <!-- CAMBIA estos dos enlaces por tus perfiles -->
-        <a href="https://instagram.com/"><img src="img/instagram.png" alt="Instagram"></a>
-        <a href="https://x.com/"><img src="img/x.png" alt="X"></a>
+                <a href="https://www.instagram.com/cuentadeartepersonal/"><img src="img/instagram.png" alt="Instagram"></a>
+        <a href="https://x.com/MechAtlas"><img src="img/x.png" alt="X"></a>
       </div>
     </div>
   </div>
@@ -63,20 +63,13 @@ nav{gap:2em}
   <h2 class="title"><img src="img/gallery.png" alt="Gallery"></h2>
   <div class="gallery">
     <nav>
-      <a class="bar" href="#illustrations">Illustrations</a>
-      <a class="bar" href="#animations">Animations</a>
-      <a class="bar" href="#doodles">Doodles</a>
+      <a href="illustrations.html">Illustrations</a>
+      <a href="animations.html">Animations</a>
     </nav>
     <img src="img/arbol.png" alt="">
   </div>
 </section>
 </main>
-
-<!-- Para agregar obras, reemplaza "Coming soon." por líneas como:
-     <img src="img/mi-dibujo.png" alt="Descripción"> -->
-<section class="works" id="illustrations"><h2>Illustrations</h2><div class="grid">Coming soon.</div></section>
-<section class="works" id="animations"><h2>Animations</h2><div class="grid">Coming soon.</div></section>
-<section class="works" id="doodles"><h2>Doodles</h2><div class="grid">Coming soon.</div></section>
 
 <footer>
   <p>This website is not yet finished.<br>More content will be added as I make more illustrations,<br>and it could be moved to another site.</p>
