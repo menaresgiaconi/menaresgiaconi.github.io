@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nazario Menares</title>
+<meta name="description" content="Nazario Menares, self-taught artist from Chile. Illustration and animation.">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poiret+One&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#141414;font:19px/1.5 "Times New Roman",Tinos,serif}
+img{max-width:100%;display:block}
+main{max-width:1040px;margin:auto;padding:40px 24px 0}
+h1{margin:0 auto 40px;max-width:460px}h1 img{width:100%}
+.about{display:grid;grid-template-columns:260px 1fr;gap:48px;align-items:center;max-width:760px;margin:0 auto 64px}
+.photo{width:100%;transform:rotate(-3deg);filter:drop-shadow(0 10px 8px #0003)}
+.bio{font:24px/1.5 "Poiret One",sans-serif;margin:0 0 20px}
+.socials{display:flex;gap:20px}.socials img{height:38px}
+h2{margin:0 auto 28px;max-width:300px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.gallery a{color:inherit;text-decoration:none;text-align:center;font-size:26px}
+.gallery a{min-width:0}
+.stack{display:block;position:relative;margin:48px 30px 26px}
+.stack img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;padding:10px 10px 30px;background:#fff;border:1px solid #e4e4e4;box-shadow:0 12px 16px -8px #0006;transition:transform .2s}
+.stack .back{position:absolute;inset:0;height:100%;aspect-ratio:auto;filter:sepia(.3) contrast(.92)}
+.stack .b1{transform:rotate(-9deg) translate(-18px,-20px);opacity:.75}
+.stack .b2{transform:rotate(8deg) translate(20px,-34px);opacity:.6}
+.stack .cover{position:relative;transform:rotate(-1deg)}
+.gallery a:hover .b1{transform:rotate(-12deg) translate(-22px,-22px)}
+.gallery a:hover .b2{transform:rotate(11deg) translate(24px,-36px)}
+.gallery a:hover .label{text-decoration:underline;text-underline-offset:6px}
+@media(prefers-reduced-motion:reduce){.stack img{transition:none}}
+a:focus-visible{outline:2px dashed #141414;outline-offset:4px}
+.tree{width:190px;margin:32px auto 0}
+footer{padding:24px 24px 40px;text-align:center;color:#666;font:15px/1.5 "Poiret One",sans-serif}
+@media(max-width:700px){main{padding-top:28px}.about{grid-template-columns:1fr;gap:28px;text-align:center;margin-bottom:56px}.photo{width:64%;margin:auto}.socials{justify-content:center}.gallery{grid-template-columns:minmax(0,1fr)}}
+body{overflow-x:clip}
+</style>
+<style>
+body::after,dialog[open]::after{content:"Lophophora";position:fixed;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:20;pointer-events:none;font:italic 14px/1 "Times New Roman",Tinos,serif;color:#141414;text-shadow:0 0 4px #fff,0 0 2px #fff;opacity:.45}
+</style>
+</head>
+<body>
+<main>
+<h1><img src="img/nombre.png" alt="Nazario Menares"></h1>
+<section class="about">
+  <img class="photo" src="img/foto.png" alt="Baby photo of Nazario wearing a red party hat">
+  <div>
+    <p class="bio">I’m an independent self-taught artist born in Chile. I mainly illustrate and animate for my personal interests.</p>
+    <div class="socials">
+      <a href="https://www.instagram.com/cuentadeartepersonal/"><img src="img/instagram.png" alt="Instagram"></a>
+      <a href="https://x.com/MechAtlas"><img src="img/x.png" alt="X"></a>
+    </div>
+  </div>
+</section>
+<section>
+  <h2><img src="img/gallery.png" alt="Gallery"></h2>
+  <nav class="gallery">
+    <a href="illustrations.html"><span class="stack"><img class="back b2" src="img/calle.jpg" alt=""><img class="back b1" src="img/vampiros.jpg" alt=""><img class="cover" src="img/paprika.jpg" alt=""></span><span class="label">Illustrations</span></a>
+    <a href="animations.html"><span class="stack"><img class="back b2" src="img/anim-3.jpg" alt=""><img class="back b1" src="img/anim-2.jpg" alt=""><img class="cover" src="img/nuevo_ppgz.gif" alt=""></span><span class="label">Animations</span></a>
+  </nav>
+  <img class="tree" src="img/arbol.png" alt="">
+</section>
+</main>
+<footer>
+  <p>*Every piece on this website is made by me<br>and is not to be used or published anywhere<br>else without permission.</p>
+</footer>
+</body>
+</html>
