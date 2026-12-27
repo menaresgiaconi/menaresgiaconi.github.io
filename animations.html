@@ -4,31 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Animations | Nazario Menares</title>
+<meta name="description" content="Animations by Nazario Menares.">
+<link rel="icon" href="img/favicon.png">
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#fff;color:#141414;font:18px/1.4 "Times New Roman",Tinos,serif}
 header a{display:flex;justify-content:center;align-items:flex-end;padding:40px 16px}
 header img{width:min(22vw,190px);min-width:130px}
-main{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:5vw;max-width:1300px;margin:auto;padding:0 4vw 60px}
-h2{font-size:1em;border-left:3px solid #333;border-radius:2px;padding-left:1.2em}
-.columns{columns:2;column-gap:24px}
-.columns a{display:block;break-inside:avoid;margin-bottom:24px}
-.columns img{display:block;width:100%;height:auto}
-@media(max-width:700px){main{grid-template-columns:1fr}}
-nav{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:0 0 36px}
-nav a{color:inherit;text-decoration:none;border:2px solid #222;border-radius:6px 14px 5px 12px/13px 5px 15px 6px;padding:8px 20px}
-nav a[aria-current],nav a:hover{background:#222;color:#fff}
-main{grid-template-columns:1fr}
-main{max-width:1000px}
-nav a,nav a:hover,nav a[aria-current]{border:0;border-radius:0;background:none;color:#141414;padding:2px 0;justify-self:start;text-decoration:none}
+nav{display:flex;justify-content:center;gap:36px;flex-wrap:wrap;margin:0 0 36px}
+nav a{color:#141414;text-decoration:none;padding:2px 0}
 nav a:hover,nav a:focus-visible{text-decoration:underline;text-underline-offset:6px}
 nav a[aria-current]{font-weight:700}
-header + nav,body > nav{gap:36px}
-main{display:block;max-width:1400px}
-.columns{columns:1}
-.columns a{margin-bottom:48px}
-.columns img{width:auto;max-width:100%;height:90vh;object-fit:contain;margin:auto}
+main{max-width:1400px;margin:auto;padding:0 4vw 60px}
+h2{font-size:1em;border-left:3px solid #333;border-radius:2px;padding-left:1.2em}
+.columns a{display:block;margin-bottom:48px}
+.columns img{display:block;max-width:100%;height:90vh;object-fit:contain;margin:auto}
 @media(max-width:900px){.columns img{width:100%;height:auto}}
+footer{padding:1em 4vw 3em;text-align:center;color:#666;font-size:14px}
 </style>
 </head>
 <body>
@@ -44,5 +36,7 @@ main{display:block;max-width:1400px}
 </div>
 </section>
 </main>
+<footer><p>*Every piece on this website is made by me and is not to be used or published anywhere else without permission.</p></footer>
+<script src="viewer.js"></script>
 </body>
 </html>
