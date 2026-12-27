@@ -9,12 +9,11 @@
 body{margin:0;background:#fff;color:#141414;font:18px/1.4 "Times New Roman",Tinos,serif}
 header a{display:flex;justify-content:center;align-items:flex-end;padding:40px 16px}
 header img{width:min(22vw,190px);min-width:130px}
-main{display:grid;grid-template-columns:1fr 1fr;gap:5vw;max-width:1300px;margin:auto;padding:0 4vw 60px}
+main{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:5vw;max-width:1300px;margin:auto;padding:0 4vw 60px}
 h2{font-size:1em;border-left:3px solid #333;border-radius:2px;padding-left:1.2em}
-.frames{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-figure{margin:0;aspect-ratio:4/5;border:3px solid #222;border-radius:6px 14px 5px 12px/13px 5px 15px 6px;padding:8px}
-figure a{display:block;height:100%}
-figure img{width:100%;height:100%;object-fit:contain;display:block}
+.columns{columns:2;column-gap:24px}
+.columns a{display:block;break-inside:avoid;margin-bottom:24px}
+.columns img{display:block;width:100%;height:auto}
 @media(max-width:700px){main{grid-template-columns:1fr}}
 nav{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:0 0 36px}
 nav a{color:inherit;text-decoration:none;border:2px solid #222;border-radius:6px 14px 5px 12px/13px 5px 15px 6px;padding:8px 20px}
@@ -27,24 +26,34 @@ nav a[aria-current],nav a:hover{background:#222;color:#fff}
 <main>
 <section>
 <h2>Painted illustrations</h2>
-<div class="frames">
-<figure><a href="img/vampiros.jpg"><img src="img/vampiros.jpg" alt="vampiros"></a></figure>
-<figure><a href="img/mechatlas.jpg"><img src="img/mechatlas.jpg" alt="mechatlas"></a></figure>
-<figure><a href="img/paprika.jpg"><img src="img/paprika.jpg" alt="paprika"></a></figure>
-<figure><a href="img/family.jpg"><img src="img/family.jpg" alt="family"></a></figure>
-<figure><a href="img/trade_poh.jpg"><img src="img/trade_poh.jpg" alt="trade_poh"></a></figure>
-<figure><a href="img/bobo.jpg"><img src="img/bobo.jpg" alt="bobo"></a></figure>
+<div class="columns">
+<a href="img/vampiros.jpg"><img src="img/vampiros.jpg" alt="vampiros"></a>
+<a href="img/mechatlas.jpg"><img src="img/mechatlas.jpg" alt="mechatlas"></a>
+<a href="img/paprika.jpg"><img src="img/paprika.jpg" alt="paprika"></a>
+<a href="img/family.jpg"><img src="img/family.jpg" alt="family"></a>
+<a href="img/trade_poh.jpg"><img src="img/trade_poh.jpg" alt="trade_poh"></a>
+<a href="img/mappy.jpg"><img src="img/mappy.jpg" alt="mappy" loading="lazy"></a>
+<a href="img/calle.jpg"><img src="img/calle.jpg" alt="calle" loading="lazy"></a>
+<a href="img/zane.jpg"><img src="img/zane.jpg" alt="zane" loading="lazy"></a>
+<a href="img/george.jpg"><img src="img/george.jpg" alt="george" loading="lazy"></a>
+<a href="img/estudios.jpg"><img src="img/estudios.jpg" alt="estudios" loading="lazy"></a>
+<a href="img/jappa-micco.jpg"><img src="img/jappa-micco.jpg" alt="jappa-micco" loading="lazy"></a>
+<a href="img/padre-madre.jpg"><img src="img/padre-madre.jpg" alt="padre-madre" loading="lazy"></a>
 </div>
 </section>
 <section>
 <h2>Illustrations</h2>
-<div class="frames">
-<figure><a href="img/fentalia.jpg"><img src="img/fentalia.jpg" alt="fentalia"></a></figure>
-<figure><a href="img/coso2.jpg"><img src="img/coso2.jpg" alt="coso2"></a></figure>
-<figure><a href="img/dodos.jpg"><img src="img/dodos.jpg" alt="dodos"></a></figure>
-<figure><a href="img/may.jpg"><img src="img/may.jpg" alt="may"></a></figure>
-<figure></figure>
-<figure></figure>
+<div class="columns">
+<a href="img/fentalia.jpg"><img src="img/fentalia.jpg" alt="fentalia"></a>
+<a href="img/dodos.jpg"><img src="img/dodos.jpg" alt="dodos"></a>
+<a href="img/bobo.jpg"><img src="img/bobo.jpg" alt="bobo"></a>
+<a href="img/coso2.jpg"><img src="img/coso2.jpg" alt="coso2"></a>
+<a href="img/may.jpg"><img src="img/may.jpg" alt="may"></a>
+<a href="img/escena-callejera.jpg"><img src="img/escena-callejera.jpg" alt="escena-callejera" loading="lazy"></a>
+<a href="img/edificio-1.jpg"><img src="img/edificio-1.jpg" alt="edificio-1" loading="lazy"></a>
+<a href="img/escena.jpg"><img src="img/escena.jpg" alt="escena" loading="lazy"></a>
+<a href="img/edificio-2.jpg"><img src="img/edificio-2.jpg" alt="edificio-2" loading="lazy"></a>
+<a href="img/personajes.jpg"><img src="img/personajes.jpg" alt="personajes" loading="lazy"></a>
 </div>
 </section>
 </main>
