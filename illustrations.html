@@ -18,6 +18,15 @@ h2{font-size:1em;border-left:3px solid #333;border-radius:2px;padding-left:1.2em
 nav{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:0 0 36px}
 nav a{color:inherit;text-decoration:none;border:2px solid #222;border-radius:6px 14px 5px 12px/13px 5px 15px 6px;padding:8px 20px}
 nav a[aria-current],nav a:hover{background:#222;color:#fff}
+main{display:block;max-width:1600px}
+section{margin-bottom:64px}
+.columns{columns:4 300px;column-gap:32px}
+.columns a{margin-bottom:32px}
+.columns a.wide{column-span:all;max-width:1200px;margin-left:auto;margin-right:auto}
+nav a,nav a:hover,nav a[aria-current]{border:0;border-radius:0;background:none;color:#141414;padding:2px 0;justify-self:start;text-decoration:none}
+nav a:hover,nav a:focus-visible{text-decoration:underline;text-underline-offset:6px}
+nav a[aria-current]{font-weight:700}
+header + nav,body > nav{gap:36px}
 </style>
 </head>
 <body>
@@ -49,7 +58,7 @@ nav a[aria-current],nav a:hover{background:#222;color:#fff}
 <a href="img/bobo.jpg"><img src="img/bobo.jpg" alt="bobo"></a>
 <a href="img/coso2.jpg"><img src="img/coso2.jpg" alt="coso2"></a>
 <a href="img/may.jpg"><img src="img/may.jpg" alt="may"></a>
-<a href="img/escena-callejera.jpg"><img src="img/escena-callejera.jpg" alt="escena-callejera" loading="lazy"></a>
+<a class="wide" href="img/escena-callejera.jpg"><img src="img/escena-callejera.jpg" alt="escena-callejera" loading="lazy"></a>
 <a href="img/edificio-1.jpg"><img src="img/edificio-1.jpg" alt="edificio-1" loading="lazy"></a>
 <a href="img/escena.jpg"><img src="img/escena.jpg" alt="escena" loading="lazy"></a>
 <a href="img/edificio-2.jpg"><img src="img/edificio-2.jpg" alt="edificio-2" loading="lazy"></a>
