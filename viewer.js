@@ -10,13 +10,49 @@
 dialog[open]{display:flex;align-items:center;justify-content:center}
 dialog img{max-width:calc(100% - 96px);max-height:92%;object-fit:contain}
 dialog button{position:absolute;border:0;background:none;color:#141414;font:40px/1 serif;padding:10px 14px;cursor:pointer}
+.p,.n,.x{z-index:1;text-shadow:0 0 6px #fff,0 0 3px #fff}
+dialog{overflow:hidden}
+dialog img{touch-action:pinch-zoom}
+dialog img.zoomed{cursor:grab;touch-action:none}
 .p{left:0}.n{right:0}.x{top:0;right:0}`;
   document.head.append(style);
   document.body.append(box);
   const img = box.querySelector('img');
   let i = 0;
+  // Zoom con la rueda (hacia el cursor) y arrastre para mover
+  let z = 1, x = 0, y = 0, drag = null;
+  const apply = () => {
+    img.style.transform = z > 1 ? `translate(${x}px,${y}px) scale(${z})` : '';
+    img.classList.toggle('zoomed', z > 1);
+  };
+  const reset = () => { z = 1; x = y = 0; drag = null; apply(); };
+  box.addEventListener('wheel', e => {
+    e.preventDefault();
+    const next = Math.min(6, Math.max(1, z * Math.exp(-e.deltaY * (e.deltaMode ? 0.05 : 0.0015))));
+    const r = img.getBoundingClientRect();
+    const dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2);
+    x += dx * (1 - next / z);
+    y += dy * (1 - next / z);
+    z = next;
+    if (z === 1) x = y = 0;
+    apply();
+  }, { passive: false });
+  img.addEventListener('pointerdown', e => {
+    if (z === 1 || e.button) return;
+    e.preventDefault();
+    drag = { x: e.clientX - x, y: e.clientY - y };
+    img.setPointerCapture(e.pointerId);
+  });
+  img.addEventListener('pointermove', e => {
+    if (!drag) return;
+    x = e.clientX - drag.x; y = e.clientY - drag.y;
+    apply();
+  });
+  img.addEventListener('lostpointercapture', () => { drag = null; });
+  img.addEventListener('dblclick', reset);
   const show = k => {
     i = (k + links.length) % links.length;
+    reset();
     img.src = links[i].getAttribute('href');
     img.alt = links[i].querySelector('img').alt;
   };
