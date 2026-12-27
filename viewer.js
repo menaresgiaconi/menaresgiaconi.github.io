@@ -34,3 +34,30 @@ dialog button{position:absolute;border:0;background:none;color:#141414;font:40px
     if (e.key === 'ArrowRight') show(i + 1);
   });
 })();
+
+// Barra compacta que aparece al bajar
+(() => {
+  const header = document.querySelector('header');
+  const nav = document.querySelector('body > nav');
+  if (!header || !nav) return;
+  const bar = document.createElement('div');
+  bar.className = 'bar-top';
+  bar.inert = true;
+  bar.append(header.querySelector('a').cloneNode(true), nav.cloneNode(true));
+  const style = document.createElement('style');
+  style.textContent = `.bar-top{position:fixed;inset:0 0 auto;z-index:10;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 40px;padding:6px 16px;background:#fff;box-shadow:0 2px 8px #0000001f;transform:translateY(-110%);visibility:hidden;transition:transform .2s,visibility .2s}
+.bar-top.on{transform:none;visibility:visible}
+.bar-top > a{display:flex;align-items:flex-end;padding:0}
+.bar-top img{width:auto;min-width:0;height:28px}
+.bar-top nav{margin:0;gap:24px;font-size:16px}
+@media(prefers-reduced-motion:reduce){.bar-top{transition:none}}`;
+  document.head.append(style);
+  document.body.append(bar);
+  const update = () => {
+    const on = nav.getBoundingClientRect().bottom < 0;
+    bar.classList.toggle('on', on);
+    bar.inert = !on;
+  };
+  addEventListener('scroll', update, { passive: true });
+  update();
+})();
