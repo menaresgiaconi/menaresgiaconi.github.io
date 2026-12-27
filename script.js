@@ -1,6 +1,5 @@
 const puntos = [...document.querySelectorAll('.dots span')];
 const columna = document.querySelector('.dots');
-const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const pos = puntos.map(() => ({ x: 0, y: 0 }));
 const radio = 280; // distancia desde la que sienten el mouse
 let mouse = null;
@@ -28,4 +27,4 @@ function mover(t) {
   });
   requestAnimationFrame(mover);
 }
-if (!quieto) requestAnimationFrame(mover);
+  requestAnimationFrame(mover);

@@ -7,7 +7,7 @@ h2 { font: 700 .95rem Montserrat, sans-serif; }
 .portada { display: block; width: min(320px, 100%); margin: 32px auto 40px; border: 6px solid #000; box-shadow: 14px 14px 18px #0002; }
 .intro { font-style: italic; font-weight: 300; font-size: .85rem; margin-bottom: 14px; }
 .socials { display: flex; justify-content: center; gap: 10px; margin-top: 12px; }
-.socials a { width: 32px; height: 32px; border-radius: 50%; background: #000; }
+.socials a { width: 32px; height: 32px; border-radius: 9px; background: #000; }
 .socials a { display: grid; place-items: center; overflow: hidden; }
 .socials img { width: 20px; }
 .socials img[src="x.png"] { width: 100%; }
@@ -16,12 +16,12 @@ hr { width: 118px; margin: 14px auto; border: 0; border-top: 2px solid #999; }
 
 nav { position: fixed; top: 0; bottom: 0; right: 9%; width: 50px; display: flex; align-items: center; justify-content: center; outline: none; }
 .dots { display: flex; flex-direction: column; gap: 7px; }
-.dots span { width: 5px; height: 5px; border-radius: 50%; background: #000; }
+.dots span { width: 5px; height: 5px; border-radius: 9px; background: #000; }
 
 .menu, .sub { position: absolute; display: flex; flex-direction: column; visibility: hidden; opacity: 0; transition: .3s; }
 .menu { right: 100%; gap: 16px; padding-right: 8px; }
 nav:hover .menu, nav:focus-within .menu { visibility: visible; opacity: 1; }
-nav:hover .dots, nav:focus-within .dots { opacity: .6; }
+nav:hover .dots, nav:focus-within .dots { opacity: 1; }
 .item { position: relative; }
 .boton, .sub a { display: block; background: #000; color: #fff; text-decoration: none; text-align: center; font-family: Montserrat, sans-serif; font-weight: 700; }
 .boton { width: 250px; padding: 20px; font-size: 1.3rem; }
