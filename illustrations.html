@@ -43,6 +43,10 @@ img{display:block;max-width:100%;height:auto}
 .figure img{width:100%}
 @media(min-width:701px){.row.mid{max-width:82%;margin-inline:auto}.row.narrow{max-width:65%;margin-inline:auto}}
 @media(max-width:700px){.row a.simple{max-width:70%;align-self:center}}
+.lineup{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:32px 16px}
+.lineup a{width:var(--w);min-width:0}
+.lineup img{width:100%}
+@media(max-width:700px){.lineup a{width:var(--m)}}
 .bio{margin:24px 0 0;text-align:left}
 @media(max-width:700px){.tall{flex-direction:column}.tall>.figure,.tall>div{flex:none;width:100%}.figure{margin-bottom:16px}.row{flex-direction:column}.row a{flex:none!important;width:100%}}
 footer{padding:1em 4vw 3em;text-align:center;color:#666;font-size:14px}
@@ -106,30 +110,18 @@ body::after,dialog[open]::after{content:"Lophophora";position:fixed;right:calc(1
 </section>
 <section>
 <h2>Sketches</h2>
-<div class="tall">
-<a class="figure" href="img/figura.jpg"><img src="img/figura.jpg" alt="Figure study" loading="lazy"></a>
-<div>
-<div class="row">
-<a href="img/reina-subditos.jpg" style="flex:1.077 1 0"><img src="img/reina-subditos.jpg" alt="Queen and subjects character sketch" loading="lazy"></a>
-</div>
-<div class="row">
-<a href="img/dodos.jpg" style="flex:1.8 1 0"><img src="img/dodos.jpg" alt="dodos"></a>
-<a href="img/logo.jpg" style="flex:1 1 0"><img src="img/logo.jpg" alt="logo"></a>
-</div>
-</div>
-</div>
-<div class="row mid">
-<a href="img/fentalia.jpg" style="flex:0.572 1 0"><img src="img/fentalia.jpg" alt="fentalia"></a>
-<a href="img/coso2.jpg" style="flex:0.82 1 0"><img src="img/coso2.jpg" alt="coso2"></a>
-</div>
-<div class="row narrow">
-<a href="img/bobo.jpg" style="flex:0.635 1 0"><img src="img/bobo.jpg" alt="bobo"></a>
-<a href="img/estudio-1.jpg" style="flex:0.361 1 0"><img src="img/estudio-1.jpg" alt="Creature sketch" loading="lazy"></a>
-</div>
-<div class="row">
-<a class="simple" href="img/personajes.jpg" style="flex:1.497 1 0"><img src="img/personajes.jpg" alt="personajes"></a>
-<a class="simple" href="img/may.jpg" style="flex:0.736 1 0"><img src="img/may.jpg" alt="may"></a>
-<a class="simple" href="img/estudio-3.jpg" style="flex:0.914 1 0"><img src="img/estudio-3.jpg" alt="Moppy sketch" loading="lazy"></a>
+<div class="lineup">
+<a href="img/figura.jpg" style="--w:37%;--m:63%"><img src="img/figura.jpg" alt="Figure study" loading="lazy"></a>
+<a href="img/reina-subditos.jpg" style="--w:59%;--m:100%"><img src="img/reina-subditos.jpg" alt="Queen and subjects character sketch" loading="lazy"></a>
+<a href="img/bobo.jpg" style="--w:36%;--m:61%"><img src="img/bobo.jpg" alt="bobo"></a>
+<a href="img/estudio-1.jpg" style="--w:24%;--m:41%"><img src="img/estudio-1.jpg" alt="Creature sketch" loading="lazy"></a>
+<a href="img/may.jpg" style="--w:29%;--m:49%"><img src="img/may.jpg" alt="may"></a>
+<a href="img/coso2.jpg" style="--w:33%;--m:56%"><img src="img/coso2.jpg" alt="coso2"></a>
+<a href="img/fentalia.jpg" style="--w:26%;--m:44%"><img src="img/fentalia.jpg" alt="fentalia"></a>
+<a href="img/dodos.jpg" style="--w:35%;--m:60%"><img src="img/dodos.jpg" alt="dodos"></a>
+<a href="img/personajes.jpg" style="--w:43%;--m:73%"><img src="img/personajes.jpg" alt="personajes"></a>
+<a href="img/estudio-3.jpg" style="--w:20%;--m:34%"><img src="img/estudio-3.jpg" alt="Moppy sketch" loading="lazy"></a>
+<a href="img/logo.jpg" style="--w:20%;--m:34%"><img src="img/logo.jpg" alt="logo"></a>
 </div>
 <p class="bio">Loose pages and studies. Quick ideas, faces and figures, kept as they came out.</p>
 </section>
