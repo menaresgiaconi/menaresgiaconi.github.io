@@ -18,9 +18,9 @@ nav a[aria-current]{font-weight:700}
 main{max-width:1400px;margin:auto;padding:0 4vw 60px}
 h2{font-size:1em;border-left:3px solid #333;border-radius:2px;padding-left:1.2em}
 .intro{max-width:55ch;margin:0 auto 40px;text-align:center;line-height:1.6}
-.columns a{display:block;margin-bottom:48px}
-.columns img{display:block;max-width:100%;height:90vh;object-fit:contain;margin:auto}
-@media(max-width:900px){.columns img{width:100%;height:auto}}
+.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:860px;margin:auto}
+.columns a{display:block}
+.columns img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain}
 footer{padding:1em 4vw 3em;text-align:center;color:#666;font-size:14px}
 </style>
 <style>
@@ -33,7 +33,7 @@ body::after,dialog[open]::after{content:"Lophophora";position:fixed;right:calc(1
 <main>
 <section>
 <h2>Animations</h2>
-<p class="intro">Short animations and motion tests, from rough sketches to clean linework.</p>
+<p class="intro">Rough animations</p>
 <div class="columns">
 <a href="img/nuevo_ppgz.gif"><img src="img/nuevo_ppgz.gif" alt="nuevo_ppgz"></a>
 <a href="img/skate.gif"><img src="img/skate.gif" alt="skate" loading="lazy"></a>
