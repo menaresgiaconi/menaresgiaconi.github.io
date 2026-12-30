@@ -24,7 +24,7 @@ dialog figcaption:empty{display:none}
 dialog.con-texto img{max-height:calc(100% - 110px)}`;
   // Página difuminada y un poco gris detrás, con barra blanca para el texto
   style.textContent += `
-dialog{background:rgba(185,185,185,.55);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+dialog{background:rgba(165,165,165,.55);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
 dialog img{box-shadow:0 20px 32px -10px #0008}
 dialog.con-texto{padding-bottom:84px}
 dialog.con-texto img{max-height:calc(100% - 36px)}
@@ -33,6 +33,8 @@ dialog figcaption small{color:#888}`;
   // Mantiene la posición mientras se cierra (cuando ya no tiene [open])
   style.textContent += `
 dialog{position:fixed;inset:0;flex-direction:column;align-items:center;justify-content:center}`;
+  style.textContent += `
+dialog::backdrop{background:transparent}`;
   document.head.append(style);
   // Títulos y fechas guardados con editor.html
   const data = document.createElement('script');
