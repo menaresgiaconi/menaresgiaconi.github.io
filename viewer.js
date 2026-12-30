@@ -15,7 +15,20 @@ dialog{overflow:hidden}
 dialog img{touch-action:pinch-zoom}
 dialog img.zoomed{cursor:grab;touch-action:none}
 .p{left:0}.n{right:0}.x{top:0;right:0}`;
+  style.textContent += `
+dialog[open]{flex-direction:column}
+dialog figcaption{position:relative;z-index:1;max-width:calc(100% - 96px);margin-top:10px;text-align:center;font:20px/1.4 "Times New Roman",Tinos,serif;color:#141414}
+dialog figcaption small{display:block;font-size:15px;color:#888}
+dialog figcaption small span{color:#bbb}
+dialog figcaption:empty{display:none}
+dialog.con-texto img{max-height:calc(100% - 110px)}`;
   document.head.append(style);
+  // Títulos y fechas guardados con editor.html
+  const data = document.createElement('script');
+  data.src = 'obras.js?t=' + Date.now();
+  document.head.append(data);
+  const cap = document.createElement('figcaption');
+  box.append(cap);
   document.body.append(box);
   const img = box.querySelector('img');
   let i = 0;
@@ -54,7 +67,18 @@ dialog img.zoomed{cursor:grab;touch-action:none}
     i = (k + links.length) % links.length;
     reset();
     img.src = links[i].getAttribute('href');
-    img.alt = links[i].querySelector('img').alt;
+    const work = (window.OBRAS || {})[links[i].getAttribute('href')] || {};
+    img.alt = work.titulo || links[i].querySelector('img').alt;
+    cap.textContent = work.titulo ? `“${work.titulo}”` : '';
+    if (work.fecha) {
+      const date = document.createElement('small');
+      // Si la fecha ya trae el año (03-2026), no se repite
+      const year = document.createElement('span');
+      year.textContent = ' | 2026';
+      date.append(work.fecha.replace(/[-\/ ]*2026$/, ''), year);
+      cap.append(date);
+    }
+    box.classList.toggle('con-texto', !!(work.titulo || work.fecha));
   };
   links.forEach((a, k) => a.addEventListener('click', e => {
     if (e.ctrlKey || e.metaKey || e.shiftKey) return;
@@ -63,7 +87,7 @@ dialog img.zoomed{cursor:grab;touch-action:none}
   box.addEventListener('click', e => {
     if (e.target.matches('.p')) show(i - 1);
     else if (e.target.matches('.n')) show(i + 1);
-    else if (e.target !== img) box.close();
+    else if (e.target !== img && !cap.contains(e.target)) box.close();
   });
   box.addEventListener('keydown', e => {
     if (e.key === 'ArrowLeft') show(i - 1);

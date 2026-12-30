@@ -10,7 +10,7 @@
   .rv{opacity:0;translate:0 22px}
   .rv.in{opacity:1;translate:none;transition:opacity .7s ease,translate .7s cubic-bezier(.2,.7,.2,1)}
 
-  main a[href^="img/"] img{transition:scale .45s cubic-bezier(.2,.7,.2,1)}
+  main a[href^="img/"] img{transition:scale .45s cubic-bezier(.2,.7,.2,1),opacity .4s}
   main a[href^="img/"]:hover img{scale:1.025}
   .gallery .stack img{transition:transform .45s cubic-bezier(.2,.7,.2,1)}
   nav a{transition:opacity .25s}
@@ -21,3 +21,13 @@
   dialog[open]{opacity:1}
   @starting-style{dialog[open]{opacity:0}}
 }
+
+/* Círculo de carga */
+main a.cargando{position:relative;min-height:120px}
+main a.cargando img,dialog.cargando img{opacity:0}
+main a.cargando::after,.stack.cargando::after,dialog.cargando::before{content:"";position:absolute;top:50%;left:50%;z-index:2;width:34px;height:34px;margin:-17px 0 0 -17px;border:3px solid #ddd;border-top-color:#141414;border-radius:50%;animation:girar .8s linear infinite}
+@keyframes girar{to{rotate:1turn}}
+@media(prefers-reduced-motion:reduce){main a.cargando::after,.stack.cargando::after,dialog.cargando::before{animation-duration:2.4s}}
+
+/* Las imágenes no se seleccionan ni se arrastran */
+img{-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
