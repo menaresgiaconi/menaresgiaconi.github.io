@@ -22,6 +22,14 @@ dialog figcaption small{display:block;font-size:15px;color:#888}
 dialog figcaption small span{color:#bbb}
 dialog figcaption:empty{display:none}
 dialog.con-texto img{max-height:calc(100% - 110px)}`;
+  // Fondo oscuro y sombra detrás de la obra
+  style.textContent += `
+dialog{background:#2b2b2b}
+dialog img{box-shadow:0 10px 45px #000c}
+dialog button,dialog figcaption{color:#f2f2f2;text-shadow:0 0 6px #000,0 0 3px #000}
+dialog figcaption small{color:#aaa}
+dialog figcaption small span{color:#777}
+dialog[open]::after{color:#fff;text-shadow:0 0 4px #000}`;
   document.head.append(style);
   // Títulos y fechas guardados con editor.html
   const data = document.createElement('script');
