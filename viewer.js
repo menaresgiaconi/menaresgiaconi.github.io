@@ -25,7 +25,7 @@ dialog.con-texto img{max-height:calc(100% - 110px)}`;
   // Fondo oscuro y sombra detrás de la obra
   style.textContent += `
 dialog{background:#2b2b2b}
-dialog img{box-shadow:0 10px 45px #000c}
+dialog img{box-shadow:0 28px 40px -8px #000}
 dialog button,dialog figcaption{color:#f2f2f2;text-shadow:0 0 6px #000,0 0 3px #000}
 dialog figcaption small{color:#aaa}
 dialog figcaption small span{color:#777}
