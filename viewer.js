@@ -22,14 +22,14 @@ dialog figcaption small{display:block;font-size:15px;color:#888}
 dialog figcaption small span{color:#bbb}
 dialog figcaption:empty{display:none}
 dialog.con-texto img{max-height:calc(100% - 110px)}`;
-  // Fondo oscuro y sombra detrás de la obra
+  // Página difuminada y un poco gris detrás, con barra blanca para el texto
   style.textContent += `
-dialog{background:#2b2b2b}
-dialog img{box-shadow:0 28px 40px -8px #000}
-dialog button,dialog figcaption{color:#f2f2f2;text-shadow:0 0 6px #000,0 0 3px #000}
-dialog figcaption small{color:#aaa}
-dialog figcaption small span{color:#777}
-dialog[open]::after{color:#fff;text-shadow:0 0 4px #000}`;
+dialog{background:rgba(185,185,185,.55);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+dialog img{box-shadow:0 20px 32px -10px #0008}
+dialog.con-texto{padding-bottom:84px}
+dialog.con-texto img{max-height:calc(100% - 36px)}
+dialog figcaption{position:absolute;left:0;right:0;bottom:0;max-width:none;height:84px;margin:0;padding:14px 48px 0;background:#fff;box-shadow:0 -2px 10px #0000001a}
+dialog figcaption small{color:#888}`;
   document.head.append(style);
   // Títulos y fechas guardados con editor.html
   const data = document.createElement('script');
