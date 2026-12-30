@@ -30,6 +30,9 @@ dialog.con-texto{padding-bottom:84px}
 dialog.con-texto img{max-height:calc(100% - 36px)}
 dialog figcaption{position:absolute;left:0;right:0;bottom:0;max-width:none;height:84px;margin:0;padding:14px 48px 0;background:#fff;box-shadow:0 -2px 10px #0000001a}
 dialog figcaption small{color:#888}`;
+  // Mantiene la posición mientras se cierra (cuando ya no tiene [open])
+  style.textContent += `
+dialog{position:fixed;inset:0;flex-direction:column;align-items:center;justify-content:center}`;
   document.head.append(style);
   // Títulos y fechas guardados con editor.html
   const data = document.createElement('script');
