@@ -56,13 +56,23 @@ body::after,dialog[open]::after{content:"Lophophora";position:fixed;right:calc(1
   bar.className = 'bar-top';
   bar.inert = true;
   bar.append(header.querySelector('a').cloneNode(true), nav.cloneNode(true));
+  const socials = document.createElement('div');
+  socials.className = 'socials';
+  socials.innerHTML = `<a href="https://www.instagram.com/cuentadeartepersonal/"><img src="img/instagram.png" alt="Instagram"><span>lophophoracl</span></a><a href="https://x.com/lophophoracl"><img src="img/x.png" alt="X"><span>lophophoracl</span></a><a href="mailto:menaresgiaconi@gmail.com"><img src="img/arroba.png" alt="Email"><span>menaresgiaconi@gmail.com</span></a>`;
+  bar.append(socials);
   const style = document.createElement('style');
   style.textContent = `.bar-top{position:fixed;inset:0 0 auto;z-index:10;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 40px;padding:6px 16px;background:#fff;box-shadow:0 2px 8px #0000001f;transform:translateY(-110%);visibility:hidden;transition:transform .2s,visibility .2s}
 .bar-top.on{transform:none;visibility:visible}
 .bar-top > a{display:flex;align-items:flex-end;padding:0}
 .bar-top img{width:auto;min-width:0;height:28px}
 .bar-top nav{margin:0;gap:24px;font-size:16px}
-@media(prefers-reduced-motion:reduce){.bar-top{transition:none}}`;
+.bar-top .socials{display:flex;gap:18px}
+.bar-top .socials a{position:relative;color:#141414;text-decoration:none}
+.bar-top .socials img{display:block;height:22px;opacity:.5;transition:opacity .2s,filter .2s}
+.bar-top .socials span{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:8px;padding:2px 8px;background:#fff;box-shadow:0 2px 8px #0000001f;white-space:nowrap;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}
+.bar-top .socials a:hover img,.bar-top .socials a:focus-visible img{opacity:1;filter:brightness(0)}
+.bar-top .socials a:hover span,.bar-top .socials a:focus-visible span{opacity:1}
+@media(prefers-reduced-motion:reduce){.bar-top,.bar-top .socials img,.bar-top .socials span{transition:none}}`;
   document.head.append(style);
   document.body.append(bar);
   const update = () => {
