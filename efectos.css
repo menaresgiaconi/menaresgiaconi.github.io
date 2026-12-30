@@ -1,0 +1,23 @@
+/* Transiciones suaves. Se desactivan si el sistema pide menos movimiento. */
+@media (prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  ::view-transition-old(root),::view-transition-new(root){animation-duration:.35s}
+  html{scroll-behavior:smooth}
+
+  main,body>header,body>nav,footer{animation:aparecer .7s ease backwards}
+  @keyframes aparecer{from{opacity:0}}
+
+  .rv{opacity:0;translate:0 22px}
+  .rv.in{opacity:1;translate:none;transition:opacity .7s ease,translate .7s cubic-bezier(.2,.7,.2,1)}
+
+  main a[href^="img/"] img{transition:scale .45s cubic-bezier(.2,.7,.2,1)}
+  main a[href^="img/"]:hover img{scale:1.025}
+  .gallery .stack img{transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+  nav a{transition:opacity .25s}
+  nav a:hover{opacity:.6}
+  html .bar-top{transition:transform .4s cubic-bezier(.2,.7,.2,1),visibility .4s}
+
+  dialog{opacity:0;transition:opacity .3s,display .3s allow-discrete,overlay .3s allow-discrete}
+  dialog[open]{opacity:1}
+  @starting-style{dialog[open]{opacity:0}}
+}
