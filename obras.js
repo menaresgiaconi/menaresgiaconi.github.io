@@ -44,47 +44,47 @@ window.OBRAS = {
     "titulo": "Manos"
   },
   "img/estudio-6.jpg": {
-    "fecha": "03-2026",
+    "fecha": "08-12",
     "titulo": "Zane"
   },
   "img/mappy.jpg": {
-    "fecha": "03-2026",
+    "fecha": "17-11",
     "titulo": "Moppy"
   },
   "img/zane.jpg": {
-    "fecha": "03-2026",
+    "fecha": "18-11",
     "titulo": "Zane"
   },
   "img/george.jpg": {
-    "fecha": "03-2026",
+    "fecha": "19-11",
     "titulo": "George"
   },
   "img/jappa-micco.jpg": {
-    "fecha": "03-2026",
+    "fecha": "20-11",
     "titulo": "Misco, Tiro & Parra"
   },
   "img/padre-madre.jpg": {
-    "fecha": "03-2026",
+    "fecha": "21-11",
     "titulo": "Padre y Madre"
   },
   "img/escena-callejera.jpg": {
-    "fecha": "03-2026",
+    "fecha": "17-12",
     "titulo": "El cura"
   },
   "img/escena.jpg": {
-    "fecha": "03-2026",
+    "fecha": "22-12",
     "titulo": "La casa oruga"
   },
   "img/edificio-1.jpg": {
-    "fecha": "03-2026",
+    "fecha": "14-12",
     "titulo": "Edificio"
   },
   "img/edificio-2.jpg": {
-    "fecha": "03-2026",
+    "fecha": "14-12",
     "titulo": "Edificios"
   },
   "img/figura.jpg": {
-    "fecha": "03-2026",
+    "fecha": "20-12",
     "titulo": "Figura"
   },
   "img/reina-subditos.jpg": {
